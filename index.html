@@ -1,51 +1,329 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>HOME | IPL BOOKING</title>
-    </head>
 
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <header>
-            <h1>IPL TICKET BOOKING</h1>
+    <title>IPL Ticket Booking</title>
 
-            <nav>
-                <ul>
-                    <li><a href="index.html">home</a></li>
-                    <li><a href="matches.html">matches</a></li>
-                    <li><a href="bookticket.html">book tickets</a></li>
-                    <li><a href="mybookings.html">my bookings</a></li>
-                    <li><a href="guidelines.html">guidelines</a></li>
-                </ul>
-            </nav>
-        </header>
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        <main>
+<body>
 
-            <section>
-                <h2>Experience the Thrill of IPL</h2>
+    <!-- ================= HEADER ================= -->
+    <header>
 
-                <p>
-                    Book your tickets and experience the excitement of IPL live in the stadium!
-                </p>
+        <h1>Welcome to IPL Ticket Booking</h1>
 
-                <a href="bookticket.html">
-                    <button>Book Ticket</button>
-                </a>
+        <h2>IPL TICKET BOOKING</h2>
 
-                <a href="matches.html">
-                    <button>View Matches</button>
-                </a>
-                
-            </section>
+        <p>Book your tickets and experience the excitement of IPL live in the stadium!</p>
 
-        </main>
+        <!-- Navigation -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="matches.html">Matches</a></li>
+                <li><a href="bookticket.html">Book Tickets</a></li>
+                <li><a href="mybookings.html">My Bookings</a></li>
+                <li><a href="guidelines.html">Guidelines</a></li>
+            </ul>
+        </nav>
 
-        <footer>
-            <p>© 2026 IPL Ticket Booking</p>
-        </footer>
+    </header>
 
-    </body>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <h2>Experience the Thrill of IPL</h2>
+
+            <p>
+                Book your tickets and experience the excitement of IPL
+                live in the stadium!
+            </p>
+
+            <a href="bookticket.html">
+                <button>Book Ticket</button>
+            </a>
+
+            <a href="matches.html">
+                <button>View Matches</button>
+            </a>
+
+        </section>
+
+
+        <!-- ================= UPCOMING MATCHES ================= -->
+        <section>
+
+            <h2>Upcoming IPL Matches</h2>
+
+            <ul class="match-list">
+
+                <li>RCB vs CSK - Bengaluru</li>
+                <li>MI vs KKR - Mumbai</li>
+                <li>RR vs SRH - Jaipur</li>
+                <li>DC vs PBKS - Delhi</li>
+                <li>GT vs LSG - Ahmedabad</li>
+                <li>CSK vs MI - Chennai</li>
+                <li>KKR vs RCB - Kolkata</li>
+                <li>SRH vs DC - Hyderabad</li>
+                <li>PBKS vs RR - Punjab</li>
+                <li>LSG vs GT - Lucknow</li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================= BOOKING FORM ================= -->
+        <section>
+
+            <h2>Book Your IPL Ticket</h2>
+
+            <form>
+
+                <!-- Name -->
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+
+                <br><br>
+
+
+                <!-- Email -->
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+
+                <br><br>
+
+
+                <!-- Phone -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" maxlength="10">
+
+                <br><br>
+
+
+                <!-- Match -->
+                <label for="match">Select Match:</label>
+
+                <select id="match" name="match">
+
+                    <option value="">Select Match</option>
+
+                    <option value="rcb-csk">RCB vs CSK</option>
+                    <option value="mi-kkr">MI vs KKR</option>
+                    <option value="rr-srh">RR vs SRH</option>
+                    <option value="dc-pbks">DC vs PBKS</option>
+                    <option value="gt-lsg">GT vs LSG</option>
+                    <option value="csk-mi">CSK vs MI</option>
+                    <option value="kkr-rcb">KKR vs RCB</option>
+                    <option value="srh-dc">SRH vs DC</option>
+                    <option value="pbks-rr">PBKS vs RR</option>
+                    <option value="lsg-gt">LSG vs GT</option>
+
+                </select>
+
+                <br><br>
+
+
+                <!-- Ticket Type -->
+                <label>Ticket Type:</label>
+
+                <input type="radio" id="general" name="ticket-type" value="general">
+                <label for="general">General</label>
+
+                <input type="radio" id="premium" name="ticket-type" value="premium">
+                <label for="premium">Premium</label>
+
+                <input type="radio" id="vip" name="ticket-type" value="vip">
+                <label for="vip">VIP</label>
+
+                <br><br>
+
+
+                <!-- Number of Tickets -->
+                <label for="tickets">Number of Tickets:</label>
+                <input type="number" id="tickets" name="tickets" min="1">
+
+                <br><br>
+
+
+                <!-- Date -->
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date">
+
+                <br><br>
+
+                <button type="submit">Submit Booking</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- ================= MATCH TABLE ================= -->
+        <section>
+
+            <h2>IPL Match Details</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th rowspan="2">Sl.No</th>
+                        <th rowspan="2">Match</th>
+                        <th rowspan="2">Venue</th>
+                        <th rowspan="2">Date & Time</th>
+                        <th colspan="3">Ticket Prices</th>
+                        <th rowspan="2">Book Now</th>
+                    </tr>
+
+                    <tr>
+                        <th>Standard</th>
+                        <th>Premium</th>
+                        <th>VIP</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>RCB vs CSK</td>
+                        <td>Bangalore</td>
+                        <td>2027-04-15 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>MI vs KKR</td>
+                        <td>Kolkata</td>
+                        <td>2027-04-16 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>RR vs SRH</td>
+                        <td>Rajasthan</td>
+                        <td>2027-04-17 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>DC vs PBKS</td>
+                        <td>Delhi</td>
+                        <td>2027-04-18 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>GT vs LSG</td>
+                        <td>Lucknow</td>
+                        <td>2027-04-19 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>CSK vs MI</td>
+                        <td>Chennai</td>
+                        <td>2027-04-20 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>7</td>
+                        <td>KKR vs RCB</td>
+                        <td>Bangalore</td>
+                        <td>2027-04-21 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>8</td>
+                        <td>SRH vs DC</td>
+                        <td>Hyderabad</td>
+                        <td>2027-04-22 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>9</td>
+                        <td>PBKS vs RR</td>
+                        <td>Punjab</td>
+                        <td>2027-04-23 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>LSG vs GT</td>
+                        <td>Gujarat</td>
+                        <td>2027-04-24 19:30</td>
+                        <td>₹500</td>
+                        <td>₹1000</td>
+                        <td>₹2000</td>
+                        <td><button>Book</button></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <p>IPL Ticket Booking</p>
+
+    </footer>
+
+</body>
+
 </html>
