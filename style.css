@@ -1,15 +1,12 @@
 :root {
-    --primary: #071952;
-    --secondary: #0d286b;
-    --accent: #d4af37;
+    --primary: #f49b9b;
+    --secondary: #155190;
+    --accent: #155190;
     --background: #f4f6f8;
     --white: #ffffff;
     --text: #222222;
     --border: #cccccc;
 }
-
-
-/* ================= BODY ================= */
 
 body {
     margin: 0;
@@ -21,9 +18,6 @@ body {
     color: var(--text);
 }
 
-
-/* ================= HEADER ================= */
-
 header {
     background-color: var(--primary);
     color: white;
@@ -34,35 +28,23 @@ header {
     
 }
 
-
-/* Main heading */
-
 header h1 {
     font-size: 30px;
     margin: 10px;
     color: #ffffff;
 }
 
-
-/* Second heading */
-
 header h2 {
     font-size: 25px;
     margin: 10px;
 
-    color: #4da6ff;
+    color: #155190;
 }
-
-
-/* Header paragraph */
 
 header p {
     font-size: 18px;
     margin: 15px;
 }
-
-
-/* ================= NAVIGATION ================= */
 
 nav {
     background-color: var(--secondary);
@@ -107,20 +89,13 @@ nav a {
     font-size: 16px;
 }
 
-
 nav a:hover {
     color: var(--accent);
 }
 
-
-/* ================= MAIN ================= */
-
 main {
     padding: 30px;
 }
-
-
-/* ================= SECTIONS ================= */
 
 section {
     background-color: var(--white);
@@ -141,9 +116,6 @@ section h2 {
     margin-top: 0;
 }
 
-
-/* ================= WELCOME SECTION ================= */
-
 .welcome-section {
     text-align: center;
 }
@@ -153,17 +125,11 @@ section h2 {
     font-size: 28px;
 }
 
-
-/* ================= MATCH LIST ================= */
-
 .match-list {
     line-height: 2;
 
     font-size: 17px;
 }
-
-
-/* ================= FORM ================= */
 
 form {
     background-color: #ffffff;
@@ -175,15 +141,9 @@ form {
     border-radius: 8px;
 }
 
-
-/* Labels */
-
 label {
     font-weight: bold;
 }
-
-
-/* Input fields */
 
 input,
 select {
@@ -198,18 +158,12 @@ select {
     font-size: 15px;
 }
 
-
-/* Input focus */
-
 input:focus,
 select:focus {
     outline: none;
 
     border: 2px solid var(--primary);
 }
-
-
-/* ================= BUTTONS ================= */
 
 button {
     background-color: var(--accent);
@@ -233,11 +187,8 @@ button {
 
 
 button:hover {
-    background-color: #c29f2f;
+    background-color: #999898;
 }
-
-
-/* ================= TABLE ================= */
 
 table {
     width: 100%;
@@ -274,14 +225,9 @@ td {
 }
 
 
-/* Table row hover */
-
 tbody tr:hover td {
     background-color: #f1f1f1;
 }
-
-
-/* ================= FOOTER ================= */
 
 footer {
     background-color: var(--primary);
@@ -294,9 +240,6 @@ footer {
 
     margin-top: 30px;
 }
-
-
-/* ================= MOBILE SCREEN ================= */
 
 @media screen and (max-width: 768px) {
 
